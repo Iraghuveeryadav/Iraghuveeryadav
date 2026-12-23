@@ -4,7 +4,6 @@
 
 - ⚙️ I work on workflow and process automation
 - 🧪 I love to experiment with my tech stack to build enterprise tools at minimal cost
-- 📍 New Delhi, India
 
 <img alt="How I work: Idea, Experiment, Automate, Enterprise tool" width="100%" src="./img/workflow.svg">
 
@@ -28,6 +27,7 @@
     <td align="center"><img alt="" width="32" height="32" src="./img/html5.svg"><br><sub><b>HTML5</b></sub></td>
     <td align="center"><img alt="" width="32" height="32" src="./img/css3.svg"><br><sub><b>CSS3</b></sub></td>
     <td align="center"><img alt="" width="32" height="32" src="./img/google.svg"><br><sub><b>Google Workspace</b></sub></td>
+    <td align="center"><img alt="" width="32" height="32" src="./img/appsscript.svg"><br><sub><b>Apps Script</b></sub></td>
     <td align="center"><img alt="" width="32" height="32" src="./img/claude.svg"><br><sub><b>Claude Code</b></sub></td>
   </tr>
 </table>
