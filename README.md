@@ -22,13 +22,13 @@
 
 <table>
   <tr>
-    <td align="center"><img alt="" width="32" height="32" src="./img/javascript.svg"><br><sub><b>JavaScript</b></sub></td>
-    <td align="center"><img alt="" width="32" height="32" src="./img/postgresql.svg"><br><sub><b>PostgreSQL</b></sub></td>
-    <td align="center"><img alt="" width="32" height="32" src="./img/html5.svg"><br><sub><b>HTML5</b></sub></td>
-    <td align="center"><img alt="" width="32" height="32" src="./img/css3.svg"><br><sub><b>CSS3</b></sub></td>
-    <td align="center"><img alt="" width="32" height="32" src="./img/google.svg"><br><sub><b>Google Workspace</b></sub></td>
     <td align="center"><img alt="" width="32" height="32" src="./img/googlesheets.svg"><br><sub><b>Google Sheets</b></sub></td>
     <td align="center"><img alt="" width="32" height="32" src="./img/appsscript.svg"><br><sub><b>Apps Script</b></sub></td>
+    <td align="center"><img alt="" width="32" height="32" src="./img/google.svg"><br><sub><b>Google Workspace Developer</b></sub></td>
+    <td align="center"><img alt="" width="32" height="32" src="./img/postgresql.svg"><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center"><img alt="" width="32" height="32" src="./img/javascript.svg"><br><sub><b>JavaScript</b></sub></td>
     <td align="center"><img alt="" width="32" height="32" src="./img/claude.svg"><br><sub><b>Claude Code</b></sub></td>
+    <td align="center"><img alt="" width="32" height="32" src="./img/html5.svg"><br><sub><b>HTML5</b></sub></td>
+    <td align="center"><img alt="" width="32" height="32" src="./img/css3.svg"><br><sub><b>CSS3</b></sub></td>
   </tr>
 </table>
