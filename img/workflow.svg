@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 170" width="840" height="170" role="img" aria-label="Idea, Experiment, Automate, Enterprise tool">
+  <rect x="1" y="1" width="838" height="168" rx="14" fill="#09131B" stroke="#1f3442" stroke-width="2"/>
+  <path d="M120 72H720" stroke="#2b4759" stroke-width="3" stroke-dasharray="6 8"/>
+  <circle r="6" cy="72" cx="120" fill="#FFE400">
+    <animate attributeName="cx" values="120;720" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#09131B" stroke="#ff652f" stroke-width="3">
+    <circle cx="120" cy="72" r="32"/>
+    <circle cx="320" cy="72" r="32"/>
+    <circle cx="520" cy="72" r="32"/>
+    <circle cx="720" cy="72" r="32"/>
+  </g>
+  <g fill="none" stroke="#FFE400" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M115 81c0-5-6-7-6-14a11 11 0 0 1 22 0c0 7-6 9-6 14zM116 87h8"/>
+    <path d="M315 58h10M317 58v9l-9 17a2 2 0 0 0 2 3h20a2 2 0 0 0 2-3l-9-17v-9M312 77h16"/>
+    <path d="M534 66a15 15 0 0 0-27-2M506 57v8h8M506 78a15 15 0 0 0 27 2M534 87v-8h-8"/>
+    <path d="M706 86V68h9v18M715 86V58h10v28M725 86V72h9v14M703 86h34"/>
+  </g>
+  <g fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+    <text x="120" y="138">Idea</text>
+    <text x="320" y="138">Experiment</text>
+    <text x="520" y="138">Automate</text>
+    <text x="720" y="138">Enterprise tool</text>
+  </g>
+</svg>
